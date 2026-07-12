@@ -195,9 +195,9 @@ def main():
 
     if 'conversation_history' not in st.session_state:
         st.session_state.conversation_history = []
-    linkedin_profile_link = "https://www.linkedin.com/in/nikita-nehra/"
-    kaggle_profile_link = "https://www.kaggle.com/nikitanehra/"
-    github_profile_link = "https://github.com/nikitanehrag24-a11y/"
+    linkedin_profile_link = "https://github.com/haryashva/"
+    kaggle_profile_link = "https://github.com/haryashva/"
+    github_profile_link = "https://github.com/haryashva/"
 
     st.sidebar.markdown(
         f"[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]({linkedin_profile_link}) "
